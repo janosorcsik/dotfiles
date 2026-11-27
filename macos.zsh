@@ -28,6 +28,7 @@ for app in "System Settings" \
   "Messages" \
   "Movist Pro" \
   "Photos" \
+  "Rex" \
   "Safari" \
   "Shottr" \
   "TextEdit" \
@@ -682,6 +683,50 @@ defaults write com.movist.MovistPro Movist_defaultAudioEQPresetId -int 14
 
 # AirPlay: transcode to HEVC
 defaults write com.movist.MovistPro Movist_airPlayTranscodeVideoCodec -string "hevc"
+
+###############################################################################
+# Rex                                                                         #
+###############################################################################
+
+# Glass interface tinted with the theme colors
+defaults write com.superlogical.rex Workspace.interfaceStyle -string "blendTheme"
+
+# Use glass for panes
+defaults write com.superlogical.rex Workspace.usesPaneGlass -bool true
+
+# Compact pane style
+defaults write com.superlogical.rex Workspace.paneDensity -string "compact"
+
+# Show pane headers on hover
+defaults write com.superlogical.rex Workspace.paneHeaderVisibility -string "onHover"
+
+# Focus follows mouse
+defaults write com.superlogical.rex Workspace.focusFollowsMouse -bool true
+
+# Use color for tab icons only for active panes
+defaults write com.superlogical.rex Workspace.tabIconColorMode -string "activePanes"
+
+# Show the app icon in the Dock only
+defaults write com.superlogical.rex Workspace.appIconVisibility -string "dockOnly"
+
+# Terminal font
+defaults write com.superlogical.rex Workspace.terminalFontName -string "JetBrains Mono"
+defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 13
+
+# Terminal line height: +20%
+defaults write com.superlogical.rex Workspace.terminalCellHeightPercent -float 20
+
+# Font smoothing
+defaults write com.superlogical.rex Workspace.terminalFontSmoothing -bool true
+
+# Use the theme palette for terminal colors
+defaults write com.superlogical.rex Workspace.terminalUseThemePalette -bool true
+
+# Render terminal colors in Display P3
+defaults write com.superlogical.rex Workspace.terminalUsesDisplayP3 -bool true
+
+# Smooth scrolling
+defaults write com.superlogical.rex Workspace.terminalSmoothScrolling -bool true
 
 ###############################################################################
 # Shottr                                                                      #
