@@ -116,8 +116,7 @@ cask "isen-ng/dotnet-sdk-versions/dotnet-sdk10"
 cask "isen-ng/dotnet-sdk-versions/dotnet-sdk10-0-400"
 # Change the behavior of the fn keys depending on the active application
 cask "fluor"
-# Terminal emulator that uses platform-native UI and GPU acceleration
-cask "ghostty"
+cask "font-jetbrains-mono"
 # AI-powered notepad for meetings
 cask "granola"
 # IRC client
@@ -140,6 +139,8 @@ cask "paragon-ntfs"
 cask "pearcleaner"
 # Increase the text size of iPhone and iPad apps
 cask "janosorcsik/tap/pixelperfect"
+# Control your tools with a few keystrokes
+cask "raycast"
 # Screenshot measurement and annotation tool
 cask "shottr"
 # Team communication and collaboration software
@@ -168,6 +169,7 @@ mas "Finances", id: 1218241304
 mas "Keynote", id: 361285480
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
+mas "Parcel", id: 375589283
 mas "Raycast Companion", id: 6738274497
 mas "SponsorBlock", id: 1573461917
 mas "Tampermonkey", id: 6738342400
