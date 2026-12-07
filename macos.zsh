@@ -697,8 +697,8 @@ defaults write com.superlogical.rex Workspace.usesPaneGlass -bool true
 # Compact pane style
 defaults write com.superlogical.rex Workspace.paneDensity -string "compact"
 
-# Show pane headers on hover
-defaults write com.superlogical.rex Workspace.paneHeaderVisibility -string "onHover"
+# Hide pane headers
+defaults write com.superlogical.rex Workspace.paneHeaderVisibility -string "never"
 
 # Focus follows mouse
 defaults write com.superlogical.rex Workspace.focusFollowsMouse -bool true
