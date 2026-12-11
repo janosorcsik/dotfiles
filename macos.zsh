@@ -91,7 +91,7 @@ defaults write NSGlobalDomain NSAutomaticQuoteSubstitutionEnabled -bool false
 defaults write NSGlobalDomain NSAutomaticDashSubstitutionEnabled -bool false
 defaults write NSGlobalDomain NSAutomaticInlinePredictionEnabled -bool false
 
-# Fn / Globe key: change input source (0 = nothing, 2 = emoji picker, 3 = dictation)
+# Fn / Globe key: change input source (0 = nothing, 1 = change input source, 2 = emoji picker, 3 = dictation)
 defaults write com.apple.HIToolbox AppleFnUsageType -int 1
 
 # "Share..." = Option+Ctrl+S
@@ -262,6 +262,10 @@ defaults write com.apple.assistant.support "Search Queries Data Sharing Status" 
 
 # Don't summarize notification previews (Apple Intelligence)
 defaults write com.apple.ncprefs summarize_previews -bool false
+
+# Disable the floating Writing Tools button on text selection (restart required)
+sudo mkdir -p /Library/Preferences/FeatureFlags/Domain
+sudo defaults write /Library/Preferences/FeatureFlags/Domain/WritingTools LightweightUI_macOS -dict Enabled -bool false
 
 # Disable personalized ads (on by default when signed in with an Apple Account)
 defaults write com.apple.AdLib allowApplePersonalizedAdvertising -bool false
@@ -727,6 +731,9 @@ defaults write com.superlogical.rex Workspace.terminalUsesDisplayP3 -bool true
 
 # Smooth scrolling
 defaults write com.superlogical.rex Workspace.terminalSmoothScrolling -bool true
+
+# Copy on select
+defaults write com.superlogical.rex Workspace.terminalCopyOnSelect -bool true
 
 ###############################################################################
 # Shottr                                                                      #
