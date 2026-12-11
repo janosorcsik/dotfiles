@@ -1,4 +1,5 @@
 .DS_Store
 .idea/*
 lazy-lock.json
+.zcompdump*
 config/opencode/service.json
