@@ -263,10 +263,6 @@ defaults write com.apple.assistant.support "Search Queries Data Sharing Status" 
 # Don't summarize notification previews (Apple Intelligence)
 defaults write com.apple.ncprefs summarize_previews -bool false
 
-# Disable the floating Writing Tools button on text selection (restart required)
-sudo mkdir -p /Library/Preferences/FeatureFlags/Domain
-sudo defaults write /Library/Preferences/FeatureFlags/Domain/WritingTools LightweightUI_macOS -dict Enabled -bool false
-
 # Disable personalized ads (on by default when signed in with an Apple Account)
 defaults write com.apple.AdLib allowApplePersonalizedAdvertising -bool false
 

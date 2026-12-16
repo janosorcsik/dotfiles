@@ -10,8 +10,6 @@ brew "automake"
 brew "azure-cli"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
-# Get/set bluetooth power and discoverable state
-brew "blueutil"
 # Multi-shell multi-command argument completer
 brew "carapace"
 # Power of curl, ease of use of httpie
@@ -111,11 +109,12 @@ cask "daisydisk"
 # Translate words without ever opening a dictionary
 cask "dictionaries"
 # This cask follows releases from https://github.com/dotnet/core/tree/master
-cask "isen-ng/dotnet-sdk-versions/dotnet-sdk10"
+cask "isen-ng/dotnet-sdk-versions/dotnet-sdk11"
 # This cask follows releases from https://github.com/dotnet/core/tree/master
-cask "isen-ng/dotnet-sdk-versions/dotnet-sdk10-0-400"
+cask "isen-ng/dotnet-sdk-versions/dotnet-sdk11-0-100"
 # Change the behavior of the fn keys depending on the active application
 cask "fluor"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
 # AI-powered notepad for meetings
 cask "granola"
@@ -141,6 +140,8 @@ cask "pearcleaner"
 cask "janosorcsik/tap/pixelperfect"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Screenshot measurement and annotation tool
 cask "shottr"
 # Team communication and collaboration software
@@ -173,7 +174,6 @@ mas "Parcel", id: 375589283
 mas "Raycast Companion", id: 6738274497
 mas "SponsorBlock", id: 1573461917
 mas "Tampermonkey", id: 6738342400
-mas "TestFlight", id: 899247664
 mas "Things", id: 904280696
 mas "Tomito", id: 1526042938
 mas "Wipr", id: 1662217862
